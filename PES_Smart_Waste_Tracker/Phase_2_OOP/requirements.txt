@@ -1,0 +1,3 @@
+# PES Smart Waste Tracker - Phase 2 uses Python 3 standard library only
+# (sqlite3, abc, datetime, csv, unittest, contextlib, os, math)
+# No external third-party packages are required.
